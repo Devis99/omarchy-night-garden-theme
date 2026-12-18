@@ -1,0 +1,144 @@
+# Night Garden shell: deep teal ground, glazed-tile surfaces, saffron focus.
+
+[bar]
+background       = "#012324"
+background-alpha = 1.0
+text             = "#cde3ea"
+active           = "#f6dd5c"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(f6dd5c)"
+active-border-foreground = "rgb(f6dd5c)"
+
+[controls]
+normal-color        = "#cde3ea"
+normal-fill-alpha   = 0.04
+normal-border       = "#798c94"
+normal-border-width = 1
+normal-border-alpha = 0.42
+
+hover-cursor-color        = "#effaff"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#5fd0c6"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#effaff"
+focus-fill-alpha   = 0.08
+focus-border       = "#f6dd5c"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#effaff"
+selected-fill-alpha   = 0.16
+selected-border       = "#5fd0c6"
+selected-border-width = 1
+selected-border-alpha = 0.9
+
+pressed-color        = "#f6dd5c"
+pressed-fill-alpha   = 0.18
+selection-color      = "#5fd0c6"
+selection-fill-alpha = 0.24
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#0f3334"
+background-alpha = 1.0
+text             = "#cde3ea"
+border           = "#5fd0c6"
+border-alpha     = 0.72
+border-width     = 1
+
+[tooltip]
+background       = "#001c1d"
+background-alpha = 0.97
+text             = "#cde3ea"
+border           = "#798c94"
+border-alpha     = 0.78
+border-width     = 1
+
+[notifications]
+background       = "#0f3334"
+background-alpha = 1.0
+text             = "#cde3ea"
+border           = "#5fd0c6"
+border-alpha     = 0.72
+border-width     = 1
+countdown        = "#f2cf5b"
+
+[launcher]
+background                = "#0f3334"
+background-alpha          = 0.98
+text                      = "#cde3ea"
+border                    = "#5fd0c6"
+border-alpha              = 0.72
+border-width              = 1
+scrim                     = "#001516"
+scrim-alpha               = 0.66
+selected-background       = "#504719"
+selected-background-alpha = 0.82
+selected-text             = "#f6dd5c"
+selected-border           = "#f6dd5c"
+selected-border-alpha     = 0.9
+selected-border-width     = "0 0 0 2"
+
+[menu]
+background                = "#0f3334"
+background-alpha          = 1.0
+text                      = "#cde3ea"
+border                    = "#5fd0c6"
+border-alpha              = 0.72
+border-width              = 1
+scrim                     = "#001516"
+scrim-alpha               = 0.66
+selected-background       = "#504719"
+selected-background-alpha = 0.82
+selected-text             = "#f6dd5c"
+selected-border           = "#f6dd5c"
+selected-border-alpha     = 0.9
+selected-border-width     = "0 0 0 2"
+
+[polkit]
+background       = "#0f3334"
+background-alpha = 1.0
+text             = "#cde3ea"
+text-error       = "#e5604a"
+border           = "#5fd0c6"
+border-error     = "#e5604a"
+border-alpha     = 0.72
+border-width     = 1
+scrim            = "#001516"
+scrim-alpha      = 0.66
+accent           = "#f6dd5c"
+
+[lock]
+background       = "#0f3334"
+background-alpha = 0.88
+text             = "#cde3ea"
+placeholder      = "#798c94"
+text-error       = "#e5604a"
+border           = "#5fd0c6"
+border-active    = "#f6dd5c"
+border-error     = "#e5604a"
+border-alpha     = 0.82
+border-width     = 1
+selection        = "#504719"
+selection-alpha  = 0.82
+
+[image-picker]
+scrim                   = "#001516"
+scrim-alpha             = 0.58
+text                    = "#cde3ea"
+selected-border         = "#f6dd5c"
+selected-border-alpha   = 0.92
+unselected-border       = "#798c94"
+unselected-border-alpha = 0.48

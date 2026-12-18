@@ -1,0 +1,9 @@
+# cliamp theme - Night Garden
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#f6dd5c"     # saffron: active item and focus
+bright_fg = "#effaff"  # bright cream-blue: primary text and time
+fg = "#798c94"         # muted blue-grey: secondary text
+green = "#5fd0c6"      # turquoise tile: playing indicator and spectrum lows
+yellow = "#f2cf5b"     # saffron: spectrum mids and warnings
+red = "#e5604a"         # pomegranate: spectrum peaks and errors
