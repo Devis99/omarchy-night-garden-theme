@@ -1,5 +1,7 @@
 <h1 align="center">Night Garden</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/night-garden"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>A Persian night garden in turquoise tile and saffron lamplight.</b><br>A quiet Omarchy theme for the cool water, dark cypress, and warm lamps of a courtyard after sunset.</p>
 
 ![Night Garden Omarchy theme preview](preview.png)
